@@ -223,7 +223,7 @@ li{
 #home .home-txt .container .txt .btns{
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 18px;
     flex-wrap: wrap;
 }
 
