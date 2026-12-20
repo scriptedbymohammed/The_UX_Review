@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Exo", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+li{
+    list-style: none;
+}
+
+.black-border{
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.blackBox-shadow{
+    box-shadow: 6px 6px #000;
+}
+
+
+.tag{
+    position: absolute;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    z-index: 10;
+}
+
+.txtTag{ 
+    background-color: #000000;
+    top: -75px;
+    left: -9px;
+    transform: rotate(-3deg);
+}
+
+.imgTag{
+    top: -15px;
+    right: 10px;
+    background-color: #FB2C36;
+    transform: rotate(17deg);
+}
+
+.btn{
+    cursor: pointer;
+}
+
+.btn.btnTranslate:hover{
+    transform: translate(4px, 4px);
+}
+
+.btn.btnNeubrutalism:hover{
+    box-shadow: 2px 2px 0 #000; 
+}
+
+
+.container{
+    margin: 0 auto;
+    width: 82%;
+}
+
+#home{
+    position: relative;
+    background-color: #FFF085;
+    padding: 20px 0;
+    height: 100dvh;
+}
+
+.box{
+    position: absolute;
+}
+
+.box-1{
+    top: 60px;
+    left: 45px;
+    width: 150px;
+    height: 150px;
+    background-color: rgba(0, 0, 0,0.1);
+    transform: rotate(7deg);
+    z-index: 1;
+}
+.box-2{
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    top: 160px;
+    right: 100px;
+    transform: rotate(45deg);
+    background-color: oklch(63.78% 0.23729 25.422 / 0.225);
+    z-index: 1;
+}
+.box-3{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    bottom: 115px;
+    left: 720px;
+    transform: rotate(45deg);
+    background-color: oklch(62.078% 0.20567 259.002 / 0.215);
+    z-index: 1;
+}
+
+
+#home .navbar .container{
+    position: sticky;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    z-index: 1000;
+}
+
+#home .navbar .container .logo{
+    color: #111111;
+    font-size: 33px;
+    font-weight: 800;
+}
+
+#home .navbar .container .logo span{
+    color: #FF6900;
+}
+
+
+#home .navbar  .container .links ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+#home  .navbar  .container .links ul li a{
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+    transition: color 0.5s ease;
+}
+
+#home  .navbar  .container .links ul li a:hover{
+    color: #FF7A50;
+}
+
+#home  .navbar  .container .links ul li .star-icon{
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+#home  .navbar  .container .btn{
+    color:#000;
+    background-color: #FFD15B;
+    padding: 8px 16px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+#home .home-txt{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100dvh;
+    z-index: 5;
+}
+
+
+
+#home .home-txt .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+#home .home-txt .container .txt{
+    width: 50%;
+    position: relative;
+}
+
+
+
+#home .home-txt .container .txt h1{
+    display: flex;
+    flex-direction: column;
+    font-size: 75px;
+    font-weight: 900;
+    margin-bottom: 25px;
+    text-shadow: 3px 5px #000;
+}
+
+#home .home-txt .container .txt h1 span.blcak{
+    color: #000;
+}
+#home .home-txt .container .txt h1 span.red{
+    color: #E7000B;
+}
+#home .home-txt .container .txt h1 span.yellow{
+    color: #155DFC;
+}
+
+#home .home-txt .container .txt p{
+    padding: 16px;
+    margin: 0px 0px 50px;
+    background-color: #ffffff;
+    font-size: 24px;
+    font-weight: 500;
+    max-width: 85%;
+}
+
+
+#home .home-txt .container .txt .btns{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#home .home-txt .container .txt .btns .btn{
+    padding: 16px 32px;
+    font-size: 27px;
+    font-weight: 700;
+    border: 4px solid rgb(0, 0, 0);
+    transition: all 0.1s ease;
+}
+
+
+#home .home-txt .container .txt .btns .btn.black{
+    background-color: #000;
+    color: #fff;
+}
+#home .home-txt .container .txt .btns .btn.white{
+    background-color: #fff;
+    color: #000;
+}
+
+#home .home-txt .container .txt .btns .btn .icon{
+    margin-right: 20px;
+}
+
+
+#home .home-txt .container .img{
+    position: relative;
+}
+
+
+#home .home-txt .container .img{
+    width: 50%;
+}
+
+#home .home-txt .container .img img{
+    width: 600px;
+    height: 397px;
+    transform: rotate(2deg);
+    border: 4px solid rgb(0, 0, 0);
+    transition: all 0.5s ease;
+}
+
+
+#home .home-txt .container .img img:hover{
+    transform: translate(-5px,-5px) rotate(2deg);
+}
