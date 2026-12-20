@@ -68,8 +68,10 @@ li{
 
 .container{
     margin: 0 auto;
-    width: 82%;
+    width: 85%;
 }
+
+
 
 #home{
     position: relative;
@@ -186,7 +188,7 @@ li{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* gap: 30px; */
+    gap: 50px;
     padding: 0 20px;
 }
 
@@ -221,14 +223,12 @@ li{
     background-color: #ffffff;
     font-size: 24px;
     font-weight: 500;
-    max-width: 75%;
 }
 
 #home .home-txt .container .txt .btns{
     display: flex;
     align-items: center;
     gap: 18px;
-    flex-wrap: wrap;
 }
 
 #home .home-txt .container .txt .btns .btn{
@@ -236,7 +236,6 @@ li{
     font-size: 27px;
     font-weight: 700;
     border: 4px solid rgb(0, 0, 0);
-    flex-shrink: 0;
     transition: all 0.1s ease;
 }
 
@@ -256,6 +255,7 @@ li{
 
 #home .home-txt .container .img{
     position: relative;
+    width: 50%;
 }
 
 #home .home-txt .container .img img{
@@ -269,4 +269,69 @@ li{
 
 #home .home-txt .container .img img:hover{
     transform: translate(-5px,-5px) rotate(2deg);
+}
+
+.navbar .links-responsive{
+    display: none;
+}
+
+@media screen and (max-width: 1250px){
+    #home .home-txt .container{
+        flex-wrap: wrap;
+    }
+
+    #home .home-txt .container .txt{
+        width: 100%;
+    }
+
+    #home .home-txt .container .img{
+        width: 100%;
+    }
+
+
+    #home .home-txt .container .img img{
+        width: 100%;
+        transform: rotate(0deg);
+    }
+
+    #home .navbar .container .links ul{
+        display: none;
+    }
+
+    #home .navbar .container .btn{
+        display: none;
+    }
+
+    .navbar .links-responsive{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 5px;
+        font-size: 24px;
+        font-weight: 400;
+        transition: all 0.3s ease;
+    }
+
+    .navbar .links-responsive:hover{
+        transform: scale(1.1);
+    }
+}
+
+
+@media screen and (max-width:679px) {
+    
+
+    #home .home-txt .container .txt .btns .btn{
+        font-size: 17.5px;
+        padding: 14px 28px;
+    }
+}
+
+
+@media screen and (max-width:520px){
+    #home .home-txt .container .txt h1{
+        font-size: 54px;
+    }
 }
