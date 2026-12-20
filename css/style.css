@@ -174,7 +174,6 @@ li{
     display: flex;
     justify-content: center;
     align-items: center;
-    /* margin: 100px 0; */
     z-index: 5;
 }
 
@@ -225,6 +224,7 @@ li{
     display: flex;
     align-items: center;
     gap: 25px;
+    flex-wrap: wrap;
 }
 
 #home .home-txt .container .txt .btns .btn{
@@ -232,6 +232,7 @@ li{
     font-size: 27px;
     font-weight: 700;
     border: 4px solid rgb(0, 0, 0);
+    flex-shrink: 0;
     transition: all 0.1s ease;
 }
 
