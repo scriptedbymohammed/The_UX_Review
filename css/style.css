@@ -14,7 +14,6 @@ a{
     text-decoration: none;
 }
 
-
 li{
     list-style: none;
 }
@@ -27,7 +26,6 @@ li{
     box-shadow: 6px 6px #000;
 }
 
-
 .tag{
     position: absolute;
     padding: 10px 20px;
@@ -37,7 +35,7 @@ li{
     z-index: 10;
 }
 
-.txtTag{ 
+.txtTag{
     background-color: #000000;
     top: -75px;
     left: -9px;
@@ -60,9 +58,8 @@ li{
 }
 
 .btn.btnNeubrutalism:hover{
-    box-shadow: 2px 2px 0 #000; 
+    box-shadow: 2px 2px 0 #000;
 }
-
 
 .container{
     margin: 0 auto;
@@ -73,7 +70,10 @@ li{
     position: relative;
     background-color: #FFF085;
     padding: 20px 0;
-    height: 100dvh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
 }
 
 .box{
@@ -89,8 +89,8 @@ li{
     transform: rotate(7deg);
     z-index: 1;
 }
+
 .box-2{
-    position: absolute;
     width: 70px;
     height: 70px;
     top: 160px;
@@ -99,20 +99,24 @@ li{
     background-color: oklch(63.78% 0.23729 25.422 / 0.225);
     z-index: 1;
 }
+
 .box-3{
-    position: absolute;
     width: 100px;
     height: 100px;
     bottom: 115px;
-    left: 720px;
+    left: 50%;
     transform: rotate(45deg);
     background-color: oklch(62.078% 0.20567 259.002 / 0.215);
     z-index: 1;
 }
 
+#home .navbar{
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+}
 
 #home .navbar .container{
-    position: sticky;
     background-color: #FFFFFF;
     border-radius: 16px;
     display: flex;
@@ -120,7 +124,6 @@ li{
     justify-content: space-between;
     align-items: center;
     padding: 15px 25px;
-    z-index: 1000;
 }
 
 #home .navbar .container .logo{
@@ -133,31 +136,30 @@ li{
     color: #FF6900;
 }
 
-
-#home .navbar  .container .links ul{
+#home .navbar .container .links ul{
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 25px;
 }
 
-#home  .navbar  .container .links ul li a{
+#home .navbar .container .links ul li a{
     font-size: 16px;
     font-weight: 600;
     color: #000;
     transition: color 0.5s ease;
 }
 
-#home  .navbar  .container .links ul li a:hover{
+#home .navbar .container .links ul li a:hover{
     color: #FF7A50;
 }
 
-#home  .navbar  .container .links ul li .star-icon{
+#home .navbar .container .links ul li .star-icon{
     margin-right: 10px;
     font-size: 14px;
 }
 
-#home  .navbar  .container .btn{
+#home .navbar .container .btn{
     color:#000;
     background-color: #FFD15B;
     padding: 8px 16px;
@@ -172,11 +174,9 @@ li{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100dvh;
+    /* margin: 100px 0; */
     z-index: 5;
 }
-
-
 
 #home .home-txt .container{
     display: flex;
@@ -191,8 +191,6 @@ li{
     position: relative;
 }
 
-
-
 #home .home-txt .container .txt h1{
     display: flex;
     flex-direction: column;
@@ -202,13 +200,15 @@ li{
     text-shadow: 3px 5px #000;
 }
 
-#home .home-txt .container .txt h1 span.blcak{
+
+#home .home-txt .container .txt h1 span.black{
     color: #000;
 }
 #home .home-txt .container .txt h1 span.red{
     color: #E7000B;
 }
-#home .home-txt .container .txt h1 span.yellow{
+
+#home .home-txt .container .txt h1 span.blue{
     color: #155DFC;
 }
 
@@ -220,7 +220,6 @@ li{
     font-weight: 500;
     max-width: 85%;
 }
-
 
 #home .home-txt .container .txt .btns{
     display: flex;
@@ -235,7 +234,6 @@ li{
     border: 4px solid rgb(0, 0, 0);
     transition: all 0.1s ease;
 }
-
 
 #home .home-txt .container .txt .btns .btn.black{
     background-color: #000;
@@ -253,21 +251,18 @@ li{
 
 #home .home-txt .container .img{
     position: relative;
-}
-
-
-#home .home-txt .container .img{
     width: 50%;
 }
 
 #home .home-txt .container .img img{
-    width: 600px;
-    height: 397px;
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
     transform: rotate(2deg);
     border: 4px solid rgb(0, 0, 0);
     transition: all 0.5s ease;
 }
-
 
 #home .home-txt .container .img img:hover{
     transform: translate(-5px,-5px) rotate(2deg);
