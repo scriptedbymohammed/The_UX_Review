@@ -31,8 +31,12 @@ li{
     box-shadow: 6px 6px #000;
 }
 
-.tag{
+
+.postion-tag{
     position: absolute;
+}
+
+.tag{
     padding: 10px 20px;
     font-size: 18px;
     font-weight: 700;
@@ -40,19 +44,6 @@ li{
     z-index: 10;
 }
 
-.txtTag{
-    background-color: #000000;
-    top: -75px;
-    left: -9px;
-    transform: rotate(-3deg);
-}
-
-.imgTag{
-    top: -15px;
-    right: -18px;
-    background-color: #FB2C36;
-    transform: rotate(17deg);
-}
 
 .btn{
     cursor: pointer;
@@ -176,6 +167,10 @@ li{
     transition: all 0.3s ease;
 }
 
+#home .navbar .links-responsive{
+    display: none;
+}
+
 #home .home-txt{
     position: relative;
     display: flex;
@@ -252,6 +247,20 @@ li{
     margin-right: 20px;
 }
 
+#home .home-txt .container .txt .tag{
+    background-color: #000000;
+    top: -75px;
+    left: -9px;
+    transform: rotate(-3deg);
+}
+
+#home .home-txt .container .img .tag{
+    top: -15px;
+    right: -18px;
+    background-color: #FB2C36;
+    transform: rotate(17deg);
+}
+
 
 #home .home-txt .container .img{
     position: relative;
@@ -271,8 +280,145 @@ li{
     transform: translate(-5px,-5px) rotate(2deg);
 }
 
-.navbar .links-responsive{
-    display: none;
+
+#articles{
+    background-color: #f5f5f5;
+    border-top: 4px solid rgb(0,0,0);
+}
+
+#articles .container{
+    padding: 80px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#articles .container .left-side{
+    width: 65%;
+}
+
+#articles .container .right-side{
+    width: 35%;
+}
+
+
+#articles .container .left-side .heading{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 0px 48px;
+
+}
+
+#articles .container .left-side .heading h2{
+    font-size: 48px;
+    font-weight: 900;
+    color: #000;
+}
+
+#articles .container .left-side .heading .tag{
+    background-color: #000;
+    transform: rotate(5deg);
+}
+
+#articles .container .left-side .article{
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+    gap: 20px;
+    padding: 30px 15px 20px;
+    border: 4px solid rgb(0, 0, 0);
+    margin: 0px 0px 32px;
+}
+
+#articles .container .left-side .article .img{
+    position: relative;
+    width: 40%;
+}
+
+#articles .container .left-side .article .img .tag{
+    top: -10px;
+    right: -8px;
+    text-align: center;
+    width: 46.7125px;
+    height: 27.1875px;
+    padding: 4px 8px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+#articles .container .left-side .article-1 .img .tag{
+    background-color: #FB2C36;
+    transform: rotate(10deg);
+}
+
+
+
+#articles .container .left-side .article .img img{
+    width: 100%;
+}
+
+
+
+#articles .container .left-side .article .article-txt .article-tag{
+    display: inline-block;
+    width: 75px;
+    height: 30px;
+    margin: 0 0 20px;
+    padding: 4px 12px;
+    text-align: center; 
+    font-size: 14px;
+    font-weight: 700; 
+}
+
+#articles .container .left-side .article-1 .article-txt .article-tag{
+    background-color: #FFDF20;
+    transform: rotate(-2deg);
+}
+
+
+#articles .container .left-side .article-txt h3{
+    color: #000;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+#articles .container .left-side .article-txt h3.h-red:hover{
+    color: #E7000B;
+}
+
+#articles .container .left-side .article-txt p{
+    color: #000;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 29.25px;
+    margin-bottom: 30px;
+}
+
+#articles .container .left-side .article-txt .info{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+#articles .container .left-side .article-txt .info div{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 700;
+    gap: 10px;
+}
+
+#articles .container .left-side .article-txt .info .likes{
+    color: #E7000B;
 }
 
 @media screen and (max-width: 1250px){
@@ -302,7 +448,7 @@ li{
         display: none;
     }
 
-    .navbar .links-responsive{
+    #home .navbar .links-responsive{
         display: flex;
         justify-content: center;
         align-items: center;
@@ -314,7 +460,7 @@ li{
         transition: all 0.3s ease;
     }
 
-    .navbar .links-responsive:hover{
+    #home .navbar .links-responsive:hover{
         transform: scale(1.1);
     }
 }
