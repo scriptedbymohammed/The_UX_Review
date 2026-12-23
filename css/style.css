@@ -1119,7 +1119,7 @@ li{
     }
 
     #authors .container .cards .author-card{
-    width: 49%;    
+    width: 100%;    
     }
 
     #community .container .community-content{
@@ -1145,6 +1145,7 @@ li{
     }
 
 }
+
 
 
 @media screen and (max-width:679px) {
