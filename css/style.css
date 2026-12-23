@@ -1099,6 +1099,15 @@ li{
         flex-direction: column;
     }
 
+    #authors .container .cards{
+    flex-wrap: wrap;
+    gap: 16px;
+    }
+
+    #authors .container .cards .author-card{
+    width: 48%;    
+    }
+
 }
 
 
@@ -1113,10 +1122,6 @@ li{
     }
 
 
-    #authors .container .cards{
-    flex-wrap: wrap;
-    gap: 16px;
-    }
 
     #authors .container .cards .author-card{
     width: 100%;    
@@ -1145,6 +1150,8 @@ li{
     }
 
 }
+
+
 
 
 
