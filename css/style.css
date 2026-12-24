@@ -289,7 +289,7 @@ li{
 
 #home .home-txt .container .img img{
     max-width: 600px;
-    height: 376px;
+    height: 500px;
     object-fit: cover;
     transform: rotate(2deg);
     border: 4px solid rgb(0, 0, 0);
@@ -1075,6 +1075,7 @@ li{
     #home .home-txt .container .img img{
         width: 100%;
         max-width: 100%;
+        height: 376px;
         transform: rotate(0deg);
     }
 
@@ -1175,6 +1176,11 @@ li{
 
 
 @media screen and (max-width:679px) {
+
+
+    #home .home-txt{
+        margin: 0 0 65px;
+    }
     
 
     #home .home-txt .container .txt .btns .btn{
@@ -1201,6 +1207,11 @@ li{
 
 
 @media screen and (max-width:580px){
+
+    #home{
+        padding-top: 260px
+    }
+
     #home .home-txt .container .txt h1{
         font-size: 40px;
     }
