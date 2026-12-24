@@ -193,6 +193,7 @@ li{
     justify-content: center;
     align-items: center;
     height: 120dvh;
+    margin: 0 0 32px;
     z-index: 5;
 }
 
@@ -1055,7 +1056,7 @@ li{
 
 @media screen and (max-width: 1250px){
     #home{
-        padding: 180px 0 50px;
+        padding: 180px 0 0;
     }
 
     #home .home-txt .container{
@@ -1199,7 +1200,7 @@ li{
 }
 
 
-@media screen and (max-width:520px){
+@media screen and (max-width:580px){
     #home .home-txt .container .txt h1{
         font-size: 40px;
     }
