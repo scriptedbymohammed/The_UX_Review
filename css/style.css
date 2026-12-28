@@ -190,6 +190,105 @@ li{
     display: none;
 }
 
+
+#home .navbar .side-menu{
+    position: fixed;
+    inset: 0;
+    visibility: hidden;
+    transition: visibility 0.3s ease;
+    z-index: 1001;
+}
+
+#home .navbar .side-menu .overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#home .navbar .side-menu .menu-content{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    max-width: 90%;
+    height: 100%;
+    overflow-y: auto;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border-left: 4px solid rgb(0, 0, 0);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+
+/* open the menu */
+#home .navbar .side-menu:target{
+    visibility: visible;
+}
+
+#home .navbar .side-menu:target .overlay{
+    opacity: 1;
+}
+
+#home .navbar .side-menu:target .menu-content{
+    transform: translateX(0);
+}
+
+#home .navbar .side-menu .menu-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-top: 2px solid rgb(0, 0, 0);
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+#home .navbar .side-menu .menu-heading h3{
+    font-size: 24px;
+    font-weight: 900;
+}
+
+#home .navbar .side-menu .close-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    color: #000;
+    font-size: 22px;
+}
+
+#home .navbar .side-menu ul{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin: 32px 0;
+}
+
+#home .navbar .side-menu ul li a{
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+#home .navbar .side-menu ul li a:hover{
+    color: #FF7A50;
+}
+
+#home .navbar .side-menu .btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    background-color: #FFD15B;
+    color: #000;
+    font-size: 17px;
+}
+
 #home .home-txt{
     position: relative;
     display: flex;
